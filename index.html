@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cooking Easy — Indian Recipes for Corporate Folks</title>
+  <meta name="description" content="Curated, easy Indian recipes for working professionals. Take a quick test, get a personalised diet plan, recipes from Indian fitness influencers, grocery lists & a weight tracker." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ctext y='52' font-size='52'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="nav">
+    <div class="brand">
+      <span class="leaf">🌿</span>
+      <span>Cooking Easy</span>
+    </div>
+    <nav class="nav-links">
+      <a href="#how" data-nav>How it works</a>
+      <a href="#recipes-preview" data-nav>Recipes</a>
+      <a href="#influencers" data-nav>Inspired by</a>
+      <button class="btn btn-primary" id="startCta">Take the test</button>
+    </nav>
+  </header>
+
+  <!-- LANDING -->
+  <section class="hero" id="landing">
+    <div class="hero-inner">
+      <p class="eyebrow">For corporate folks who eat at their desks</p>
+      <h1>Easy Indian recipes. Built around <em>your</em> body & your week.</h1>
+      <p class="lead">Take a 90-second test. Get a personalised diet chart, meal-prep recipes from India's top fitness influencers, a weekly grocery list, and a simple weight tracker — all in one peaceful place.</p>
+      <div class="cta-row">
+        <button class="btn btn-primary btn-lg" id="heroStart">Start the test →</button>
+        <a class="btn btn-ghost btn-lg" href="#recipes-preview">Peek at recipes</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>40+</strong><span>curated recipes</span></div>
+        <div><strong>15 min</strong><span>avg cook time</span></div>
+        <div><strong>Veg & non-veg</strong><span>both covered</span></div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="bowl">
+        <div class="bowl-top"></div>
+        <div class="steam s1"></div>
+        <div class="steam s2"></div>
+        <div class="steam s3"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="how">
+    <h2>How it works</h2>
+    <div class="cards">
+      <div class="card">
+        <div class="card-num">1</div>
+        <h3>Take the test</h3>
+        <p>Tell us your body stats, goal, timeline and food preference. ~90 seconds.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">2</div>
+        <h3>Get your plan</h3>
+        <p>Calorie target, macro split, 7-day meal plan, tips on digestion, exercise and consistency.</p>
+      </div>
+      <div class="card">
+        <div class="card-num">3</div>
+        <h3>Cook & track</h3>
+        <p>Auto-built weekly + monthly grocery list and a weekly weight log to keep you honest.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section soft" id="recipes-preview">
+    <h2>A taste of the recipe library</h2>
+    <p class="muted">All recipes are easy, meal-prep friendly and inspired by Indian fitness influencers & home-cook traditions.</p>
+    <div class="recipe-grid" id="recipePreviewGrid"></div>
+  </section>
+
+  <section class="section" id="influencers">
+    <h2>Curated from voices we trust</h2>
+    <p class="muted">Recipes are inspired by long-form work from these Indian nutrition & fitness voices. Always check their original channels for the canonical version.</p>
+    <div class="influencer-row">
+      <div class="chip">Rujuta Diwekar</div>
+      <div class="chip">Pooja Makhija</div>
+      <div class="chip">Yasmin Karachiwala</div>
+      <div class="chip">Munmun Ganeriwal</div>
+      <div class="chip">Luke Coutinho</div>
+      <div class="chip">Nidhi Nahata (JustBe)</div>
+      <div class="chip">Ranveer Brar</div>
+      <div class="chip">Shashank Mehta (Whole Truth)</div>
+      <div class="chip">Suman Agarwal</div>
+      <div class="chip">Dr. Siddhant Bhargava</div>
+    </div>
+  </section>
+
+  <!-- QUIZ -->
+  <section class="quiz-wrap hidden" id="quiz">
+    <div class="quiz-card">
+      <div class="quiz-head">
+        <button class="btn btn-ghost btn-sm" id="quizBack">← Back</button>
+        <div class="progress"><div class="progress-bar" id="progressBar"></div></div>
+        <span class="step-label" id="stepLabel">Step 1 of 7</span>
+      </div>
+      <div class="quiz-body" id="quizBody"></div>
+    </div>
+  </section>
+
+  <!-- PLAN -->
+  <section class="plan-wrap hidden" id="plan">
+    <aside class="plan-side">
+      <div class="brand small"><span class="leaf">🌿</span> Cooking Easy</div>
+      <div class="plan-summary" id="planSummary"></div>
+      <nav class="plan-nav">
+        <button class="plan-tab active" data-tab="overview">Overview</button>
+        <button class="plan-tab" data-tab="diet">Diet chart</button>
+        <button class="plan-tab" data-tab="recipes">Recipes</button>
+        <button class="plan-tab" data-tab="tips">Tips</button>
+        <button class="plan-tab" data-tab="tracker">Weight tracker</button>
+        <button class="plan-tab" data-tab="grocery">Grocery list</button>
+      </nav>
+      <button class="btn btn-ghost btn-sm" id="retakeBtn">Retake test</button>
+    </aside>
+    <main class="plan-main">
+      <div class="tab-pane active" id="tab-overview"></div>
+      <div class="tab-pane" id="tab-diet"></div>
+      <div class="tab-pane" id="tab-recipes"></div>
+      <div class="tab-pane" id="tab-tips"></div>
+      <div class="tab-pane" id="tab-tracker"></div>
+      <div class="tab-pane" id="tab-grocery"></div>
+    </main>
+  </section>
+
+  <footer class="footer">
+    <p>Made with 🌿 for desk-bound folks who still want to eat well.</p>
+    <p class="fine">Educational only — not medical advice. Consult a registered dietitian or doctor for personal guidance.</p>
+  </footer>
+
+  <script src="recipes.js"></script>
+  <script src="plans.js"></script>
+  <script src="groceries.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
